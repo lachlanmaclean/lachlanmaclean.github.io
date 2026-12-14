@@ -56,6 +56,21 @@ h1, h2, h3, h4 { font-family: "Rubik", sans-serif; line-height: 1.08; margin: 0 
 .screens { padding: 56px 0 24px; }
 .strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
 .strip img { border-radius: var(--r-m); border: 1px solid var(--line); background: var(--card); }
+/* Waitlist form (hero) */
+.waitlist { margin-top: 26px; max-width: 520px; }
+.waitlist > label { display: block; font: 800 .82rem "Rubik", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--yellow); margin-bottom: 10px; }
+.wl-row[hidden] { display: none; }
+.wl-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.wl-row input { flex: 1 1 220px; min-height: 58px; padding: 0 20px; border-radius: var(--r-l); border: 3px solid var(--card); background: var(--card); color: var(--ink); font: 500 1.05rem "DM Sans", system-ui, sans-serif; }
+.wl-row input:focus { outline: 3px solid var(--yellow); outline-offset: 2px; }
+.wl-row .btn { border: 0; cursor: pointer; }
+.wl-row .btn:disabled { opacity: .6; cursor: default; }
+.hero-card p.wl-note { font-size: .95rem; margin: 10px 0 0; }
+.hero-card p.wl-note a { color: var(--yellow); }
+.hero-card p.wl-note.ok { color: var(--yellow); font-weight: 700; font-size: 1.1rem; }
+.hero-card p.wl-note.err { color: #FFB4A6; font-weight: 700; }
+.wl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
 @media (max-width: 900px) {
   .strip { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
   .strip img { width: 62vw; max-width: 280px; flex: none; scroll-snap-align: center; }
