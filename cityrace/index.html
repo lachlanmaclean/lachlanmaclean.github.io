@@ -133,6 +133,7 @@
       var form = document.getElementById("waitlist");
       var msg = document.getElementById("wl-msg");
       var btn = form.querySelector("button");
+      var loadedAt = Date.now();
       form.addEventListener("submit", function (e) {
         e.preventDefault();
         var email = form.email.value.trim();
@@ -148,7 +149,7 @@
         fetch(form.action, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email: email, website: form.website.value })
+          body: JSON.stringify({ email: email, website: form.website.value, t: Date.now() - loadedAt })
         }).then(function (r) {
           return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; });
         }).then(function (res) {
