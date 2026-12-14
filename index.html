@@ -3,121 +3,147 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>City Race · Run your own city race</title>
-  <meta name="description" content="City Race is an iPhone app for running your own race across your city. Teams solve clues, find checkpoints and beat challenges. Launching 1 February 2027.">
-  <meta property="og:title" content="City Race · Run your own city race">
-  <meta property="og:description" content="Solve clues, find hosts, beat the other teams across town. Launching on iPhone 1 February 2027.">
-  <meta property="og:image" content="https://chillypenguin.co.nz/cityrace/assets/img/panorama.jpg">
-  <meta property="og:url" content="https://chillypenguin.co.nz/cityrace/">
-  <meta name="theme-color" content="#F6F1E6">
-  <link rel="icon" href="/cityrace/assets/img/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/cityrace/assets/img/apple-touch-icon.png">
-  <link rel="preload" href="/cityrace/assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/cityrace/assets/cityrace.css">
+  <title>Chilly Penguin · Apps by Lachlan Maclean</title>
+  <meta name="description" content="Chilly Penguin is the one-person app studio of Lachlan Maclean, a systems engineer in New Zealand who builds apps in his spare time.">
+  <meta property="og:title" content="Chilly Penguin · Apps by Lachlan Maclean">
+  <meta property="og:description" content="Small, friendly apps made by one person in New Zealand.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chillypenguin.co.nz/">
+  <meta name="theme-color" content="#F3F9FD">
+  <link rel="icon" href="/assets/img/penguin.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="cr-header">
+
+  <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="/cityrace/"><img class="mark" src="/cityrace/assets/img/mark.svg" alt="">City Race</a>
-      <nav class="cr-nav" aria-label="City Race">
-        <a href="#how" class="hide-sm">How it works</a>
-        <a href="#hosts" class="hide-sm">For hosts</a>
-        <a href="/cityrace/support/">Support</a>
+      <a class="brand" href="/" aria-label="Chilly Penguin home">
+        <img src="/assets/img/penguin.svg" alt="">
+        <span>Chilly <b>Penguin</b></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about" class="hide-sm">About</a>
+        <a href="#apps">Apps</a>
+        <a href="#contact">Say hi</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <div class="wrap">
-      <section class="hero-card" aria-labelledby="hero-title">
-        <svg class="route" viewBox="0 0 400 300" aria-hidden="true" preserveAspectRatio="xMaxYMin meet">
-          <path d="M40 290 C90 270 120 230 150 190 S210 120 260 110 S340 60 390 20" fill="none" stroke="#C93C26" stroke-width="9" stroke-linecap="round" stroke-dasharray="0.1 22"/>
-          <circle cx="260" cy="110" r="11" fill="#FFFCF5"/>
-          <circle cx="390" cy="20" r="24" fill="#F2C230"/>
-        </svg>
-        <div style="position:relative">
-          <p class="eyebrow">Ready to race?</p>
-          <h1 id="hero-title">Run your own city race</h1>
-          <p>Solve clues, find hosts, beat the other teams across town. Make a race for your friends, your workmates or your whole club.</p>
-          <div class="btns">
-            <a class="btn" href="#how">See how it works</a>
-            <a class="btn btn-outline on-ink" href="#hosts">Host a race</a>
-          </div>
-          <div class="launch"><span class="pill-live">Soon</span>On the App Store for iPhone from 1 February 2027</div>
-        </div>
-        <img class="icon" src="/cityrace/assets/img/app-icon.png" alt="City Race app icon">
-      </section>
-    </div>
-
-    <section class="screens" aria-label="App screens">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="snow" aria-hidden="true">
+        <span style="left:6%;top:18%">❄</span><span style="left:44%;top:10%;font-size:14px">❄</span>
+        <span style="left:58%;top:70%;font-size:16px">❄</span><span style="left:92%;top:24%">❄</span>
+        <span style="left:18%;top:78%;font-size:14px">❄</span><span style="left:80%;top:60%;font-size:12px">❄</span>
+      </div>
       <div class="wrap">
-        <div class="strip">
-          <img src="/cityrace/assets/img/screen-1.jpg" alt="Race your crew across the city: the live map with your team's trail" loading="lazy">
-          <img src="/cityrace/assets/img/screen-2.jpg" alt="Every team, one city: the race countdown" loading="lazy">
-          <img src="/cityrace/assets/img/screen-3.jpg" alt="Crack the clue: a riddle card with hints" loading="lazy">
-          <img src="/cityrace/assets/img/screen-4.jpg" alt="Beat the challenge: the checkpoint card and your host" loading="lazy">
-          <img src="/cityrace/assets/img/screen-5.jpg" alt="First team home wins: the finish podium" loading="lazy">
-          <img src="/cityrace/assets/img/screen-6.jpg" alt="Host your own city race: the race builder" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="sec" id="how" aria-labelledby="how-title">
-      <div class="narrow">
-        <p class="eyebrow dark">Clue by clue</p>
-        <h2 id="how-title">Every team. <span class="red">One city. Go!</span></h2>
-        <p class="intro">A City Race is a real race on real streets. Nobody sees where the next checkpoint is. You work it out.</p>
-        <ol class="legs">
-          <li class="leg start"><span class="num">S</span><div><h3>Build the race</h3><p>The race director drops checkpoints on the map, writes the clues and invites a host for each stop.</p></div></li>
-          <li class="leg"><span class="num">1</span><div><h3>Teams join with a code</h3><p>Scan the QR code or type the 6-character code. Pick a team name, colour and photo.</p></div></li>
-          <li class="leg"><span class="num">2</span><div><h3>Crack the clue</h3><p>Riddles, ciphers and photo clues point to the next spot. Stuck? Take a hint, with a time penalty.</p></div></li>
-          <li class="leg"><span class="num">3</span><div><h3>Beat the challenge</h3><p>Reach the checkpoint and your phone knows. Meet your host, take on the challenge and grab the next clue.</p></div></li>
-          <li class="leg finish"><span class="num">F</span><div><h3>First team home wins</h3><p>Podium, times and every photo from the day, ready to share with your team.</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="sec" id="hosts" aria-labelledby="hosts-title">
-      <div class="wrap">
-        <div class="panel">
-          <p class="eyebrow">For hosts</p>
-          <h2 id="hosts-title">Host your own city race.</h2>
-          <p class="intro">Everything a race director needs, in one app. No spreadsheets, no group chat chaos.</p>
-          <div class="cards">
-            <div class="card"><div class="badge" style="background:var(--red)">1</div><h3>Race builder</h3><p>Pin checkpoints, write clues, choose challenges and see at a glance what's ready.</p></div>
-            <div class="card"><div class="badge" style="background:var(--blue)">2</div><h3>Live dashboard</h3><p>Watch every team move across the map and see who's next to arrive at each stop.</p></div>
-            <div class="card"><div class="badge" style="background:var(--green)">3</div><h3>Checkpoint hosts</h3><p>Each host sees the teams heading their way and moves them on when the challenge is done.</p></div>
-            <div class="card"><div class="badge" style="background:var(--purple)">4</div><h3>Messages</h3><p>Broadcast to every team at once, or message and call any team from the app.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec" aria-labelledby="town-title">
-      <div class="wrap home-town">
         <div>
-          <p class="eyebrow dark">Made in Aotearoa</p>
-          <h2 id="town-title">Built in Christchurch, <span class="red">for every city.</span></h2>
-          <p class="intro">City Race is made by Lachlan Maclean, a solo developer in Christchurch, New Zealand, so that anyone can host a great day out across their own town.</p>
+          <span class="eyebrow">Kia ora, I'm Lachlan</span>
+          <h1 id="hero-title">I make small, friendly apps from New Zealand.</h1>
+          <p class="lead">Chilly Penguin is my one-person app studio. Systems engineer by day, app maker by night and weekend.</p>
           <div class="btns">
-            <a class="btn btn-outline" href="/">More from Chilly Penguin</a>
+            <a class="btn btn-primary" href="#apps">See my apps</a>
+            <a class="btn btn-ghost" href="/cityrace/">New: City Race →</a>
           </div>
         </div>
-        <div class="stamp" aria-hidden="true"><div><small>Launch day</small><strong>1 Feb<br>2027</strong><small>Checkpoint 1</small></div></div>
+        <div class="hero-art">
+          <img src="/assets/img/penguin.svg" alt="Pip, a little blue penguin in a knitted beanie and scarf">
+          <div class="floe" aria-hidden="true"></div>
+        </div>
+      </div>
+      <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 70 480 10 720 34 C960 58 1200 18 1440 38 L1440 70 L0 70 Z" fill="#FFFFFF"/></svg>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-card">
+          <h3>The short version</h3>
+          <ul class="facts">
+            <li><span class="ic" aria-hidden="true">👋</span><span><strong>Lachlan Maclean</strong>, the person behind Chilly Penguin</span></li>
+            <li><span class="ic" aria-hidden="true">🗺️</span><span>Based in Christchurch, New Zealand</span></li>
+            <li><span class="ic" aria-hidden="true">🛠️</span><span>Systems engineer by trade</span></li>
+            <li><span class="ic" aria-hidden="true">📱</span><span>Builds iPhone and Android apps on his own</span></li>
+            <li><span class="ic" aria-hidden="true">🏁</span><span>Currently: getting City Race ready for 1 February 2027</span></li>
+          </ul>
+        </div>
+        <div class="about-text">
+          <h2 class="section-title" id="about-title">Hi, I'm Lachlan.</h2>
+          <p>I'm a systems engineer in New Zealand. My day job is keeping complicated things running smoothly, and in my spare time I like turning ideas into apps that people actually enjoy using.</p>
+          <p>Chilly Penguin is the name I publish under. It's just me: I come up with the idea, design it, build it, test it and answer the support emails. That means every app gets a lot of care, and you'll always be talking to the person who made it.</p>
+          <p>The mascot is Pip, a little blue penguin who feels the cold. Every app I make carries a bit of Pip's spirit: simple, a bit playful, and made to be shared with the people around you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <h2 class="section-title" id="apps-title">Apps</h2>
+        <p class="section-intro">Things I've built and things I'm building. New apps get added here as they hatch.</p>
+
+        <!-- To add an app: copy one <article class="app-card"> block below and change the text.
+             Make it an <a class="app-card" href="/your-app/"> instead if it has its own page. -->
+        <div class="apps-grid">
+          <a class="app-card featured" href="/cityrace/">
+            <img src="/assets/img/cityrace-icon.png" alt="City Race app icon">
+            <div>
+              <span class="pill">iPhone · Launching 1 Feb 2027</span>
+              <h3>City Race</h3>
+              <p>Run your own race across your city. Teams solve clues to find each checkpoint, beat a challenge from a real person, and race to the finish. Built in Christchurch.</p>
+            </div>
+            <span class="more">Visit City Race →</span>
+          </a>
+
+          <article class="app-card">
+            <div class="app-icon" style="background:#3FA9F5" aria-hidden="true">Aa</div>
+            <span class="pill">Android app</span>
+            <h3>Sid's Word of the Day</h3>
+            <p>A new word every day, with a simple way to build your vocabulary.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="app-icon" style="background:#14406E" aria-hidden="true">$</div>
+            <span class="pill">Android app</span>
+            <h3>Budgetmate</h3>
+            <p>Budget tracking and expense management that stays out of your way.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="app-icon" style="background:#1F7FC7" aria-hidden="true">✓</div>
+            <span class="pill">Web system</span>
+            <h3>Visitordash</h3>
+            <p>Contractor sign-in and visitor management for worksites and offices.</p>
+          </article>
+
+          <div class="app-card placeholder">
+            <span class="pill soon">Coming soon</span>
+            <h3>Next idea</h3>
+            <p>Pip is already sketching the next one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <img class="peek" src="/assets/img/penguin.svg" alt="">
+        <h2 class="section-title" id="contact-title">Say hi</h2>
+        <p>Got feedback on one of my apps, an idea, or just want to chat about building things? I read every email.</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn btn-ghost" href="mailto:hello@chillypenguin.co.nz">hello@chillypenguin.co.nz</a>
+          <a class="btn btn-primary" style="background:#3FA9F5" href="https://github.com/lachlanmaclean">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="cr-footer">
+  <footer class="site-footer">
     <div class="wrap">
-      <div class="by"><img src="/assets/img/penguin.svg" alt=""><span>© 2026 City Race by <a href="/">Chilly Penguin</a> · Christchurch, NZ</span></div>
-      <nav aria-label="City Race legal">
-        <a href="/cityrace/privacy/">Privacy Policy</a>
-        <a href="/cityrace/terms/">Terms of Use</a>
-        <a href="/cityrace/support/">Support</a>
-      </nav>
+      <span>© <span id="y">2026</span> Lachlan Maclean · Chilly Penguin · Made in New Zealand</span>
+      <span><a href="/cityrace/">City Race</a> · <a href="/cityrace/privacy/">City Race privacy</a> · <a href="/cityrace/support/">Support</a></span>
     </div>
   </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
 </html>
