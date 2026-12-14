@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chilly Penguin · Apps by Lachlan Maclean</title>
+  <meta name="description" content="Chilly Penguin is the one-person app studio of Lachlan Maclean, a systems engineer in New Zealand who builds apps in his spare time.">
+  <meta property="og:title" content="Chilly Penguin · Apps by Lachlan Maclean">
+  <meta property="og:description" content="Small, friendly apps made by one person in New Zealand.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chillypenguin.co.nz/">
+  <meta name="theme-color" content="#F3F9FD">
+  <link rel="icon" href="/assets/img/penguin.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Chilly Penguin home">
+        <img src="/assets/img/penguin.svg" alt="">
+        <span>Chilly <b>Penguin</b></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about" class="hide-sm">About</a>
+        <a href="#apps">Apps</a>
+        <a href="#contact">Say hi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="snow" aria-hidden="true">
+        <span style="left:6%;top:18%">❄</span><span style="left:44%;top:10%;font-size:14px">❄</span>
+        <span style="left:58%;top:70%;font-size:16px">❄</span><span style="left:92%;top:24%">❄</span>
+        <span style="left:18%;top:78%;font-size:14px">❄</span><span style="left:80%;top:60%;font-size:12px">❄</span>
+      </div>
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">Kia ora, I'm Lachlan</span>
+          <h1 id="hero-title">I make small, friendly apps from New Zealand.</h1>
+          <p class="lead">Chilly Penguin is my one-person app studio. Systems engineer by day, app maker by night and weekend.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="#apps">See my apps</a>
+            <a class="btn btn-ghost" href="/cityrace/">New: City Race →</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="/assets/img/penguin.svg" alt="Pip, a little blue penguin in a knitted beanie and scarf">
+          <div class="floe" aria-hidden="true"></div>
+        </div>
+      </div>
+      <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 70 480 10 720 34 C960 58 1200 18 1440 38 L1440 70 L0 70 Z" fill="#FFFFFF"/></svg>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-card">
+          <h3>The short version</h3>
+          <ul class="facts">
+            <li><span class="ic" aria-hidden="true">👋</span><span><strong>Lachlan Maclean</strong>, the person behind Chilly Penguin</span></li>
+            <li><span class="ic" aria-hidden="true">🗺️</span><span>Based in Christchurch, New Zealand</span></li>
+            <li><span class="ic" aria-hidden="true">🛠️</span><span>Systems engineer by trade</span></li>
+            <li><span class="ic" aria-hidden="true">📱</span><span>Builds iPhone and Android apps on his own</span></li>
+            <li><span class="ic" aria-hidden="true">🏁</span><span>Currently: getting City Race ready for 1 February 2027</span></li>
+          </ul>
+        </div>
+        <div class="about-text">
+          <h2 class="section-title" id="about-title">Hi, I'm Lachlan.</h2>
+          <p>I'm a systems engineer in New Zealand. My day job is keeping complicated things running smoothly, and in my spare time I like turning ideas into apps that people actually enjoy using.</p>
+          <p>Chilly Penguin is the name I publish under. It's just me: I come up with the idea, design it, build it, test it and answer the support emails. That means every app gets a lot of care, and you'll always be talking to the person who made it.</p>
+          <p>The mascot is Pip, a little blue penguin who feels the cold. Every app I make carries a bit of Pip's spirit: simple, a bit playful, and made to be shared with the people around you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <h2 class="section-title" id="apps-title">Apps</h2>
+        <p class="section-intro">Things I've built and things I'm building. New apps get added here as they hatch.</p>
+
+        <!-- To add an app: copy one <article class="app-card"> block below and change the text.
+             Make it an <a class="app-card" href="/your-app/"> instead if it has its own page. -->
+        <div class="apps-grid">
+          <a class="app-card featured" href="/cityrace/">
+            <img src="/assets/img/cityrace-icon.png" alt="City Race app icon">
+            <div>
+              <span class="pill">iPhone · Launching 1 Feb 2027</span>
+              <h3>City Race</h3>
+              <p>Run your own race across your city. Teams solve clues to find each checkpoint, beat a challenge from a real person, and race to the finish. Built in Christchurch.</p>
+            </div>
+            <span class="more">Visit City Race →</span>
+          </a>
+
+          <article class="app-card">
+            <div class="app-icon" style="background:#3FA9F5" aria-hidden="true">Aa</div>
+            <span class="pill">Android app</span>
+            <h3>Sid's Word of the Day</h3>
+            <p>A new word every day, with a simple way to build your vocabulary.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="app-icon" style="background:#14406E" aria-hidden="true">$</div>
+            <span class="pill">Android app</span>
+            <h3>Budgetmate</h3>
+            <p>Budget tracking and expense management that stays out of your way.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="app-icon" style="background:#1F7FC7" aria-hidden="true">✓</div>
+            <span class="pill">Web system</span>
+            <h3>Visitordash</h3>
+            <p>Contractor sign-in and visitor management for worksites and offices.</p>
+          </article>
+
+          <div class="app-card placeholder">
+            <span class="pill soon">Coming soon</span>
+            <h3>Next idea</h3>
+            <p>Pip is already sketching the next one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <img class="peek" src="/assets/img/penguin.svg" alt="">
+        <h2 class="section-title" id="contact-title">Say hi</h2>
+        <p>Got feedback on one of my apps, an idea, or just want to chat about building things? I read every email.</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn btn-ghost" href="mailto:hello@chillypenguin.co.nz">hello@chillypenguin.co.nz</a>
+          <a class="btn btn-primary" style="background:#3FA9F5" href="https://github.com/lachlanmaclean">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="y">2026</span> Lachlan Maclean · Chilly Penguin · Made in New Zealand</span>
+      <span><a href="/cityrace/">City Race</a> · <a href="/cityrace/privacy/">City Race privacy</a> · <a href="/cityrace/support/">Support</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
