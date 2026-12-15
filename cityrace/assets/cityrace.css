@@ -66,7 +66,7 @@ h1, h2, h3, h4 { font-family: "Rubik", sans-serif; line-height: 1.08; margin: 0 
 .wl-row .btn { border: 0; cursor: pointer; }
 .wl-row .btn:disabled { opacity: .6; cursor: default; }
 .hero-card p.wl-note { font-size: .95rem; margin: 10px 0 0; }
-.hero-card p.wl-note a { color: var(--yellow); }
+.hero-card p.wl-note:empty { display: none; }
 .hero-card p.wl-note.ok { color: var(--yellow); font-weight: 700; font-size: 1.1rem; }
 .hero-card p.wl-note.err { color: #FFB4A6; font-weight: 700; }
 .wl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
