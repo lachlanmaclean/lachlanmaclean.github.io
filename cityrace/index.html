@@ -13,7 +13,7 @@
   <link rel="icon" href="/cityrace/assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/cityrace/assets/img/apple-touch-icon.png">
   <link rel="preload" href="/cityrace/assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/cityrace/assets/cityrace.css">
+  <link rel="stylesheet" href="/cityrace/assets/cityrace.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -40,19 +40,14 @@
           <p class="eyebrow">Ready to race?</p>
           <h1 id="hero-title">Run your own city race</h1>
           <p>Solve clues, find hosts, beat the other teams across town. Make a race for your friends, your workmates or your whole club.</p>
-          <div class="btns">
-            <a class="btn" href="#how">See how it works</a>
-            <a class="btn btn-outline on-ink" href="#hosts">Host a race</a>
-          </div>
-          <div class="launch"><span class="pill-live">Soon</span>On the App Store for iPhone from 1 February 2027</div>
           <form class="waitlist" id="waitlist" action="https://waitlist.prettygoodtechsupport.com/waitlist" method="post" novalidate>
-            <label for="wl-email">Get an email on launch day</label>
+            <label for="wl-email"><span class="pill-live">Soon</span>On the App Store 1 Feb 2027. Get an email on the day.</label>
             <div class="wl-row">
               <input id="wl-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
               <button class="btn" type="submit">Join the waitlist</button>
             </div>
             <div class="wl-hp" aria-hidden="true"><label for="wl-website">Leave this empty</label><input id="wl-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-            <p class="wl-note" id="wl-msg" role="status" aria-live="polite">One email when City Race launches. Unsubscribe any time. <a href="/cityrace/privacy/#collect">Privacy</a></p>
+            <p class="wl-note" id="wl-msg" role="status" aria-live="polite"></p>
           </form>
         </div>
         <img class="icon" src="/cityrace/assets/img/app-icon.png" alt="City Race app icon">
